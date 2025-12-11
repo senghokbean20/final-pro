@@ -1,0 +1,57 @@
+/* --- Top Menu --- */
+.menu {
+  background: white;
+  padding: 20px;
+  border-bottom: 1px solid #ddd;
+}
+
+.menu ul {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+  font-family: Arial, sans-serif;
+  font-size: 17px;
+}
+
+.menu-item {
+  position: relative;
+  cursor: pointer;
+}
+
+/* --- Product Preview Panel (Hidden) --- */
+.product-preview {
+  position: absolute;
+  top: 40px;
+  left: 0;
+  display: none;
+  padding: 25px 20px;
+  background: white;
+  border: 1px solid #ddd;
+  width: 900px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  z-index: 10;
+
+  display: flex;
+  gap: 25px;
+}
+
+.product-card {
+  width: 120px;
+  text-align: center;
+}
+
+.product-card img {
+  width: 100%;
+  height: auto;
+}
+
+.product-card p {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #222;
+}
+
+/* --- Hover to show dropdown --- */
+.best-seller-item:hover .product-preview {
+  display: flex;
+}
